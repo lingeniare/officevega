@@ -1,0 +1,41 @@
+OfficeVega License
+
+Copyright (c) 2026 Individual entrepreneur Dmitry Semenovich Filippov
+(OGRNIP 324595800091282, INN 590310081811) and contributors.
+All rights reserved.
+
+The "Office VEGA" software product is proprietary software licensed, not
+sold. Use of the Software is governed by the End User License Agreement
+shipped with the application (apps/shell/build/EULA-EN.txt for English,
+EULA-RU.txt for all other languages) and by the public offer published at
+https://officevega.com/oferta. In case of conflict the public offer
+prevails.
+
+In short:
+
+- Free License — granted without a license fee to individuals for
+  personal, non-commercial use only, and to non-profit organizations
+  (animal-welfare, scientific, medical, humanitarian). Commercial use is
+  NOT covered by the Free License.
+- Corporate License — required for any use in commercial or
+  entrepreneurial activity (by legal entities, individual entrepreneurs,
+  self-employed persons, and by employees or contractors of commercial
+  organizations for work purposes), and to unlock the gated AI-provider
+  features (BYOK, custom endpoints, local AI systems). The Corporate
+  License is per-Device, per-year; see the EULA and officevega.com for
+  terms and pricing.
+
+Unless a separate written contract with the Licensor says otherwise, the
+User may not redistribute the Software or its copies, sublicense it,
+transfer License Keys, remove copyright or trademark notices, or bypass
+license enforcement mechanisms.
+
+Third-party components
+
+The Software contains third-party components distributed under their own
+open-source licenses — see NOTICE and the THIRD-PARTY-NOTICES.txt file
+generated at packaging time. In particular, parts of this codebase are
+derived from the GenOffice project (Copyright Mainfunc, Inc.), licensed
+under the Apache License, Version 2.0; the text of that license is
+reproduced in LICENSE-APACHE-2.0.txt. Those components remain governed by
+their respective licenses, which this License does not limit or revoke.
